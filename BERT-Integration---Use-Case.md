@@ -16,5 +16,5 @@ The initial output is just a bunch of hidden states. You can find out number of 
 
 We can test for contextual dependency by running a cosine similarity test between vectors and evaluating from there. 
 
-What we can 
+**Using this in Code-Translation:**
 
