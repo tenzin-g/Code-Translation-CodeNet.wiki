@@ -17,4 +17,4 @@ The initial output is just a bunch of hidden states. You can find out number of 
 We can test for contextual dependency by running a cosine similarity test between vectors and evaluating from there. 
 
 **Using this in Code-Translation:**
-
+Code-Translation aims to use Python and C++ words to gain context and then ultimately translate from one programming language to another. From the tutorial, you can see how BERT uses its advanced modeling to gather words of similar meanings even if the structure of the actual words may be similar. This works because of how the vectors. 
