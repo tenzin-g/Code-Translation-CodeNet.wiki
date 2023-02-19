@@ -5,7 +5,8 @@ pip install OpenNMT-py
 ```
 will not work due to AIMOS restrictions. 
 Work around these issues with these commands:
-``sh
+
+```sh
 git clone https://github.com/OpenNMT/OpenNMT-py.git
 cd OpenNMT-py
 python setup.py install --user
